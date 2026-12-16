@@ -1,5 +1,6 @@
 ---
 title: "Deliverables for Section 2.1"
+lightbox: true
 subtitle: "Product Review and Feedback"
 date: last-modified
 format:
@@ -16,16 +17,26 @@ format:
     css: styles.css
 ---
 
----
+--- 
 
-![Once prepared, products will be here for review and feedback](images/placeholder_image.svg)
+:::: {.columns}
 
-## Feedback Form
+::: {.column width="55%"}
+![Once prepared, products will be here for review and feedback](images/placeholder_image.svg){fig-align="left" width="100%"}
+:::
+
+::: {.column width="45%"}
 ::: {.small-form}
-```{=html} 
-  <iframe src="https://docs.google.com/document/d/1i_nUEYmLGJZ8ngh6bQR6VEaLBLXsAsSCsM4656plQ9c/edit?rm=minimal">
-  </iframe>
+::: {.form-title}
+Write Feedback Here
+:::
+```{=html}
+<iframe src="https://docs.google.com/document/d/1i_nUEYmLGJZ8ngh6bQR6VEaLBLXsAsSCsM4656plQ9c/edit?rm=minimal"
+        scrolling="no" frameborder="0"></iframe>
 ```
 :::
+:::
+
+::::
 
 ---
