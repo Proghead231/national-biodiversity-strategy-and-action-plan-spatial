@@ -1,0 +1,287 @@
+---
+title: "Dominica NBSAP Spatial Products & Mapping Plan"
+subtitle: "Priority Review"
+date: last-modified
+format:
+  html:
+    link-external-newwindow: true
+    linkcolor: "#0066cc"
+    theme: slate
+    fontcolor: "#ffffff"
+    page-layout: full
+    toc: true
+    toc-location: left
+    toc-depth: 2
+    toc-expand: true
+    css: styles.css
+---
+
+## Mapping Priority Matrix
+
+Review the proposed spatial products below. Please use the **Approved** checkboxes and **Comments** column directly inside the table to share feedback or sign off on priorities. Changes save automatically.
+
+::: {.wide-sheet}
+```{=html}
+<div style="width: 100%; overflow-x: auto; margin-top: 1rem;">
+  <iframe src="https://docs.google.com/spreadsheets/d/15ZW1xAQg3Vl6pUe-HjrlpIsfCRdCCy2Rkj1nyhsJV7o/edit?rm=minimal"
+          width="100%" 
+          height="1150" 
+          style="border: 1px solid #495057; border-radius: 8px; background-color: #ffffff;">
+  </iframe>
+</div>
+```
+:::
+
+# Detailed Breakdown of Spatial Deliverables (Sections 2.1 & 6.5)
+
+Below is the technical specification for each spatial product listed in the review table above, ordered by Priority Ranks 1–15 (in order of time/effort required).
+
+---
+
+## 1. Deliverables for Section 2.1: Geography and Environment
+
+---
+
+### 1. Base Geography, Parishes, Settlements & Topography (DEM) Map / Dataset
+* **Priority Rank:** 1
+* **Target NBSAP Section:** 2.1
+* **Estimated Working Days:** 1 day
+* **Relevance & Importance:** Provides the foundational geographic reference for Dominica, establishing administrative context, rugged terrain/elevation relief
+* **Actual Products:**
+  * Administrative & Settlement Base Map (national boundary, parishes, major settlements, roads)
+  * Terrain Map (shows elevation, terrain, hydrography, peaks, volcanic peaks/mountains)
+* **Available Datasets:** 
+  * Humanitarian Data Exchange Portal (<https://data.humdata.org>)
+  * Global Digital Terrain Model (<https://portal.opentopography.org/raster?opentopoID=OTSDEM.082025.4326.1>)
+  * OpenStreetMap (<https://extract.bbbike.org>)
+  * The Smithsonian Institution's Global Volcanism Program (<https://volcano.si.edu/volcanolist_countries.cfm?country=Dominica>)
+
+---
+
+### 2. Climate Map / Dataset
+* **Priority Rank:** 2
+* **Target NBSAP Section:** 2.1
+* **Estimated Working Days:** 1 day
+* **Relevance & Importance:** Captures Dominica's rainfall and microclimatic gradients, helping explain ecosystem distribution, hydrological dynamics, and climate vulnerability.
+* **Actual Products:**
+  * Precipitation, temperature maps
+* **Available Datasets:** 
+  * CHELSA high-resolution climate dataset (1000 meter; <https://www.chelsa-climate.org>); 
+  * Spatial interpolation of dominica meteorological stations data (if available)
+
+---
+
+### 3. Soils, Geology & Geomorphology Map / Dataset
+* **Priority Rank:** 3
+* **Target NBSAP Section:** 2.1
+* **Estimated Working Days:** 1 days
+* **Relevance & Importance:** Explains underlying volcanic/geological and soil characteristics that shape vegetation zones, agricultural suitability/limitations, and erosion behavior.
+* **Actual Products:**
+  * Soil Type and Properties Map
+  * Geomorphology & Volcanic Features Map
+* **Available Datasets:** 
+  * SoilGrids 250m ( pH, soil organic carbon content, bulk density, coarse fragments content, sand content, silt content, clay content, cation exchange capacity (CEC), total nitrogen as well as soil organic carbon density and soil organic carbon stock; <https://isric.org/explore/soilgrids>)
+  * FAO Harmonized World Soil Database (soil organic carbon, pH, texture, bulk density, cation exchange capacity, total nitrogen and other soil characteristics; <https://www.fao.org/land-water/resources/tools/databases/hwsd/en>)
+  * Global Relief Clasess (GRC) Dataset (<https://zenodo.org/records/15641257>)
+  * USGS Surface Geology of the Caribbean Region (<https://data.usgs.gov/datacatalog/data/USGS:60abf6aad34ea221ce51f5f1>)
+  * The Smithsonian Institution's Global Volcanism Program (<https://volcano.si.edu/volcanolist_countries.cfm?country=Dominica>)
+
+
+---
+
+## 2. Sectoral Spatial Maps & Datasets (One Map per Sector)
+
+---
+
+### 1. Land Cover, Forest Cover & Vegetation Zonation Map / Dataset
+* **Priority Rank:** 4
+* **Target NBSAP Section:** 2.1 & 6.5
+* **Estimated Working Days:** 1 day
+* **Relevance & Importance:** Establishes Dominica's core terrestrial ecosystems for biodiversity status.
+* **Actual Products:**
+  * Land cover map
+  * Forest types, biomass map
+  * Ecoregions map
+
+* **Available Datasets:** 
+  * Esri land cover 2025 (<https://livingatlas.arcgis.com/landcoverexplorer>)
+  * Hansen Global Forest Change (<https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13>)
+  * Ecoregions of world by Olson et al. (2001; <https://databasin.org/datasets/68635d7c77f1475f9b6c1d1dbe0a4c4c/>) 
+  * Global biomass datasets (there are couple of these now) 
+
+---
+
+### 2. Watersheds, Rivers & Water Catchments Map / Dataset
+* **Priority Rank:** 5
+* **Target NBSAP Section:** 2.1 & 6.5
+* **Estimated Working Days:** 1 day
+* **Relevance & Importance:** Freshwater and watershed systems of Dominica
+* **Actual Products:**
+  * Map of watersheds, river networks, lakes/ponds, wetlands
+* **Available Datasets:** 
+  * Global Digital Terrain Model (<https://portal.opentopography.org/raster?opentopoID=OTSDEM.082025.4326.1>)
+  * Global hydrographic data (lot of hydrographic data here like watersheds, rivers, lakes, hydrographic waste, waterfalls <hydrosheds.org>) 
+  * Carrebean Handbook on Risk Information Management (Data cannot be downloaded from here; <https://charim-geonode.net/people/profile/dominica/?content=layers>)
+
+---
+
+### 3. Agriculture & Aquaculture Sector Map / Dataset
+* **Priority Rank:** 6
+* **Target NBSAP Section:** 6.5 (and 2.1 land-use context)
+* **Estimated Working Days:** 1 day
+* **Relevance & Importance:** Explicitly listed in the task outline; agriculture is central to food supply, livelihoods, and the economy.
+* **Actual Products:**
+  * Aquaculture map
+  * Crop types/diversity maps
+* **Available Datasets:** 
+  * Data on global crop diversity and crop suitability maps (Data on current and predicted future global crop diversity and individual suitability maps for the twelve most important crops, The total number of crops with suitability score ≥0.6 (crop diversity) calculated as the mean over periods 2008-2019 and projections for 2050-2061 (under RCP4.5 and RCP8.5); <https://zenodo.org/records/8407962>)
+  * CROPGRIDS(geo-referenced dataset providing area information for 173 crops circa the year 2020, at a resolution of 0.05˚ or ~5.6 km; <https://doi.org/10.6084/m9.figshare.22491997>) 
+  * Global Landside Clustering of Aquaculture Ponds Distribution Acquired from Dense Time-Series Sentinel-2 Images by Google Earth Engine (<https://zenodo.org/records/5643036>)
+  * Crop suitability for VACS crops by FAO (<https://gaez.fao.org/pages/data-access-download>)
+
+---
+
+### 4. Marine & Coastal Biodiversity (Coral Reefs, Seagrasses & Mangroves) Map / Dataset
+* **Priority Rank:** 7
+* **Target NBSAP Section:** 2.1 & 6.5
+* **Estimated Working Days:** 1 day
+* **Relevance & Importance:** Supports marine and coastal biodiversity management, reef/seagrass/coastal protection, and addressing pressures like sedimentation, pollution, coastal development, and invasive species.
+* **Actual Products:**
+  * Benthic Habitat Map (characterise different coral reef bottom types. These bottom types include communities of living organisms attached to the reef (benthos), as well as sediments and underlying substrate eg: coral habitat, sand, seagrass microalgal mat, rock, rubble etc.)
+  * Geomorphic Map (reef crest, outer reef slope, back reef slope, lagoon, plateau, etc.)
+  * Mangroove map (extent, change, biomass, height) 
+  * Marine Management & Coastal Feature Map (marine reserves, proposed marine reserves, turtle nesting beaches)
+* **Available Datasets:** 
+  * Allen Coral Atlas (<https://developers.google.com/earth-engine/datasets/catalog/ACA_reef_habitat_v2_0>)
+  * UNEP-WCMC global coral reef, seagrass, and mangrove datasets (<https://resources.unep-wcmc.org/products/0613604367334836863f5c0c10e452bf>)
+  * Global Mangrove Watch (<https://gee-community-catalog.org/projects/mangrove>); 
+  * Global Mangrove Distribution, Aboveground Biomass, and Canopy Height for year 2000 (<https://gee-community-catalog.org/projects/gmd>); 
+  * Global Mangrove Canopy Height Maps Derived from TanDEM-X for year 2015 (<https://gee-community-catalog.org/projects/mangrove_ht_tandemx>; paper is currently in review with Nature Scientific Data)
+
+---
+
+### 5. Flagship Species & Megafauna Priority Map / Dataset
+* **Priority Rank:** 8
+* **Target NBSAP Section:** 6.5
+* **Estimated Working Days:** 3 days
+* **Relevance & Importance:** Highlights focal terrestrial and marine species/habitats that guide targeted conservation actions and policy attention.
+* **Actual Products:**
+  * Endemic & Threatened Terrestrial Wildlife Habitat Map (e.g., Sisserou and Jaco parrots, endemic herpetofauna)
+  * Marine Megafauna & Coastal Nesting Hotspot Map (sperm whale nearshore corridor, sea turtle nesting beaches)
+  * Species Richness and Rarity Map
+* **Available Datasets:** 
+  * Global Biodiversity Information Facility (GBIF) Species Occurance Dataset (<https://www.gbif.org>)
+  * IUCN Species Richness and Rarity-Weighted Richness Data (<https://www.iucnredlist.org/resources/spatial-data/other-spatial-downloads>)
+* **Production Overview:** Filter and clean occurrence records, clip IUCN species ranges to suitable elevation and habitat masks, and aggregate into standardized hexagonal/grid density summaries.
+
+---
+
+### 6. Tourism Activities Map / Dataset
+* **Priority Rank:** 9
+* **Target NBSAP Section:** 6.5
+* **Estimated Working Days:** 3 days
+* **Relevance & Importance:** Explicitly requested in the task outline; Dominica's eco-tourism rely directly on healthy ecosystems, making it important to align tourism trails/sites/activities with conservation and avoid habitat or pollution impacts.
+* **Actual Products:**
+  * Terrestrial Eco-Tourism & Trail Network Map (Waitukubuli National Trail, waterfalls, thermal sites, viewpoints, tourism development areas)
+  * Marine & Coastal Recreation Map (dive/snorkelling sites, wrecks, whale-watching zones)
+  * Ecological Sensitivity Overlap Summary (tourism nodes intersecting sensitive habitats)
+* **Available Datasets:** 
+  * Trails (<https://waitukubulitrail.dm/resources/documents/; https://www.wikiloc.com/hiking-trails/waitukubuli-national-trail-202984113>)
+  * Diving sites (<https://divedominica.com/dominica-dive-sites/; https://www.padi.com/dive-sites/dominica>)
+  * Protected Areas (<https://www.protectedplanet.net/country/DMA>)
+  * Species occurance (<https://www.gbif.org>)
+  * OpenStreetMap trails and points of interest (<https://extract.bbbike.org>)
+* **Production Overview:** Get terrestrial and marine tourism inventories, and run spatial proximity/intersection checks against sensitive habitats (reefs, nesting beaches, core forest reserves).
+
+---
+
+## 3. Deliverables for Section 6.5: Spatial Priorities and Landscape-level Interventions
+
+---
+
+### 1. Candidate OECMs Map / Dataset
+* **Priority Rank:** 10
+* **Target NBSAP Section:** 6.5
+* **Estimated Working Days:** 10 days
+* **Relevance & Importance:** Captures long-term conservation contributions beyond formal protected areas.
+* **Actual Products:**
+  * Candidate OECM Map
+* **Available Datasets:** 
+  * Datasets produced in other sections
+* **Production Overview:** Based on [Site-level tool for identifying other effective area-based conservation measures (OECMs)](https://portals.iucn.org/library/sites/library/files/documents/PATRS-006-En.pdf): Collecting spatial boundaries of potential candidates (such as community forest user group maps and watershed management zones) -> removing protected areas to isolate unprotected land -> checking biodiversity and wildlife corridors to find areas with high ecological value -> tracking habitat changes over time to make sure these areas stay healthy and safe from threats -> ranking sites -> selecting top sites.
+
+### 2. Combined National Conservation Priority & KBA Overlay Map / Dataset
+* **Priority Rank:** 11
+* **Target NBSAP Section:** 6.5
+* **Estimated Working Days:** 10 days
+* **Relevance & Importance:** Directly answers the task outline's call for a combined overlay identifying the most biodiverse areas and Key Biodiversity Areas (KBAs) to anchor spatial priorities and landscape-level interventions for the 2027–2035 NBSAP.
+* **Actual Products:**
+  * Key Biodiversity Areas (KBA)
+  * Master National Conservation Priority Synthesis Map & Ranked Landscape Zones 
+* **Available Datasets:** 
+  * Biodiversity Intactness Index (measures biodiversity change using abundance data on plants, fungi and animals worldwide. The Index shows how local terrestrial biodiversity responds to human pressures such as land use change and intensification; <https://gee-community-catalog.org/projects/bii>)
+  * Datasets produced in other sections
+* **Production Overview:** Based on [A Global Standard for the Identification of Key Biodiversity Areas](https://portals.iucn.org/library/sites/library/files/documents/2016-048.pdf): Collecting species and ecosystem distribution records (such as IUCN Red List threatened species, endemics, and threatened habitats) -> screening locations against quantitative global population or extent thresholds (the 11 IUCN KBA criteria; see annex of the above doc) -> mapping suitable habitat and ecological boundaries around verified trigger species -> aligning ecological shapes with manageable boundaries (such as watersheds, protected areas, or forest management units) -> consulting local experts and stakeholders to verify species presence and boundary feasibility -> submitting finalized polygons and population evidence for independent KBA Secretariat validation.
+
+---
+
+## 4. Extras
+
+---
+
+### 1. Protected Areas Estate, Buffers & Connectivity Map / Dataset
+* **Priority Rank:** 12
+* **Target NBSAP Section:** 6.5 (with ties to 2.1)
+* **Estimated Working Days:** 10 days
+* **Relevance & Importance:** Protected areas underpin terrestrial, inland water, and marine conservation through intact ecosystems and soil/coastal buffering, while connectivity and transition zones support ecologically representative, well-connected conservation networks.
+* **Actual Products:**
+  * National Protected Areas Estate Map, Buffer / Transition Zone Layer around core PA and Ecological Connectivity Map
+* **Available Datasets:** 
+  * Biodiversity Intactness Index (measures biodiversity change using abundance data on plants, fungi and animals worldwide. The Index shows how local terrestrial biodiversity responds to human pressures such as land use change and intensification; <https://gee-community-catalog.org/projects/bii>)
+  * World Database on Protected Areas (https://www.protectedplanet.net/country/DMA) 
+  * Global Digital Terrain Model (<https://portal.opentopography.org/raster?opentopoID=OTSDEM.082025.4326.1>)
+  * OpenStreetMap (<https://extract.bbbike.org>)
+
+---
+
+---
+
+### 3. Multi-Hazard Exposure & Environmental Vulnerability Map / Dataset
+* **Priority Rank:** 13
+* **Target NBSAP Section:** 2.1 & 6.5
+* **Estimated Working Days:** 10 days
+* **Relevance & Importance:** Captures landslide, erosion, coastal/storm, and volcanic/hydrological hazards that affect both biodiversity/protected areas and human/economic resilience in Dominica.
+* **Actual Products:**
+  * Landslide & Soil Erosion Susceptibility Map
+  * Coastal Surge / Sea-Level Rise & Volcanic Hazard Exposure Layer
+  * Composite Ecosystem Vulnerability Index Map
+* **Available Datasets:** 
+  * Global Coastal Characteristics (GCC): a global dataset of geophysical, hydrodynamic, and socioeconomic coastal indicators (with 80 indicators covering the geophysical, hydrometeorological, and socioeconomic environment at a high alongshore resolution of 1 km and provided at ∼ 730 000 points along the global ice-free coastline.) https://essd.copernicus.org/articles/16/3433/2024/
+  * The Smithsonian Institution's Global Volcanism Program (<https://volcano.si.edu/volcanolist_countries.cfm?country=Dominica>)
+  * DomiNode (not working currently)
+  * Caribbean Handbook on Risk Information Management (CHARIM) hazard layers (datasets not available for download)
+* **Production Overview:** • Modeling individual hazard layers (coastal surge/waves from GCC, inland landslide/erosion susceptibility, volcanic, and flood zones) -> mapping exposure by intersecting hazards with ecosystems, protected areas -> assessing ecological sensitivity (habitat fragmentation, endemic species richness, soil erodibility) -> normalizing and combining hazard, exposure, and sensitivity scores into a composite vulnerability index -> classifying high-vulnerability hotspots.
+
+---
+
+### 4. Unified NBSAP Spatial Geodatabase
+* **Priority Rank:** 14
+* **Target NBSAP Section:** 2.1 & 6.5 (supporting deliverable)
+* **Estimated Working Days:** 2 days
+* **Relevance & Importance:** Ensures consistent projections, clean boundaries, transparent source dates/limitations, and clear documentation of data gaps to support ongoing NBSAP implementation, reporting, and a biodiversity knowledge/data mechanism.
+* **Actual Products:**
+  * Standardized File Geodatabase / GeoPackage (`Dominica_NBSAP_2027_2035.gpkg`) with unified CRS, topology-checked layers, and ISO-compliant metadata
+* **Available Datasets:** All layers across deliverables 1–15.
+* **Production Overview:** Enforce consistent coordinate reference systems (`WGS 1984 UTM Zone 20N`), run geometry/topology validation, standardize field schemas, and compile a layer-by-layer metadata and data-gap audit table.
+
+---
+
+## 5. Important Links
+
+---
+
+### Important Sites:
+  * Non-georeferenced Maps (Soils, Forestry Management Zones, Watershed Management Units, Parishes, Protected Areas) https://dominica.pislmsids.org/maps-and-data/
+  * Dataset that cannot be downloaded: https://charim-geonode.net/
+
+---

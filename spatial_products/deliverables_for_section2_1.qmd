@@ -1,0 +1,31 @@
+---
+title: "Deliverables for Section 2.1"
+subtitle: "Product Review and Feedback"
+date: last-modified
+format:
+  html:
+    link-external-newwindow: true
+    linkcolor: "#0066cc"
+    theme: slate
+    fontcolor: "#ffffff"
+    page-layout: full
+    toc: true
+    toc-location: left
+    toc-depth: 2
+    toc-expand: true
+    css: styles.css
+---
+
+---
+
+![Once prepared, products will be here for review and feedback](images/placeholder_image.svg)
+
+## Feedback Form
+::: {.small-form}
+```{=html} 
+  <iframe src="https://docs.google.com/document/d/1i_nUEYmLGJZ8ngh6bQR6VEaLBLXsAsSCsM4656plQ9c/edit?rm=minimal">
+  </iframe>
+```
+:::
+
+---

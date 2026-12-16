@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Dominica NBSAP Spatial Products"
+  navbar:
+    background: dark
+    left:
+      - href: index.qmd
+        text: "Mapping Plan"
+      - href: spatial_products/deliverables_for_section2_1.qmd
+        text: "Deliverables for Section 2.1"
+  sidebar:
+    style: "docked"
+    search: true
+
+format:
+  html:
+    theme: slate
+    fontcolor: "#ffffff"
+    css: styles.css
+    toc: true
+    toc-location: right
+    toc-depth: 3
+    toc-expand: true
