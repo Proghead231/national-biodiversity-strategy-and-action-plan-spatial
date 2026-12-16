@@ -1,0 +1,15 @@
+.wide-sheet {
+  width: 100%;          /* Increase or decrease (e.g., 110%, 125%, 135%) */
+  max-width: 85vw;      /* Prevents overflowing past the right edge of the screen */
+  margin-left: -2%;     /* Optional: nudges slightly left to stay centered */
+  height: 100%;
+}
+
+/* Keep normal 100% width on mobile screens so it doesn't overflow */
+@media (max-width: 991px) {
+  .wide-sheet {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+  }
+}
